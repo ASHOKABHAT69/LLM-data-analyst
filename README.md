@@ -1,2 +1,6 @@
 GEMINI 3.5 FLASH POWERED DATA ANALYST, WITH STATELESS, MEOEMRY MANAGEMENT  and OPTIMISED TOKEN USAGE
 MAJORLY MADE FOR STOCK TICK DATA, for files crossing 45,000+ cells (7000x6)
+
+![Tested on TCS mock test CSV data)(LLM-DATA-ANALYST-OUTPUT.png)
+
+CSV UTF-8 is preferred than CSV! for this assistant
